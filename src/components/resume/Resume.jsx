@@ -33,7 +33,7 @@ export default function Resume() {
           <h3 className="text-2xl font-semibold mb-3">EDUCATION</h3>
           <p>2010 - 2013 | Greveskogen VGS, Dance program</p>
           <p>2013 - 2016 | Bårdar Academy, Dance program</p>
-          <p>2023 - 2024 | Noroff University, Frontend Development</p>
+          <p>2023 - 2024 | Noroff Vocational School, Frontend Development</p>
         </div>
         <div className="mb-5">
           <h3 className="text-2xl font-semibold mb-3">WORK EXPERIENCE</h3>
@@ -107,21 +107,18 @@ export default function Resume() {
             </div>
           ) : (
             <div className="flex flex-col gap-6 md:gap-2 items-start">
+              <p>2026 - present | Butikkmedarbeider, Meny Klokkerjordet</p>
               <p>
-                2012 - Currently | Dancer, choreographer and danceteacher{" "}
+                2023 - 2026 | Butikkmedarbeider, Låseansvarlig ved Meny Skøyen
+              </p>
+              <p>
+                2012 - 2025 | Dancer, choreographer and danceteacher{" "}
                 <button
                   className="ms-auto ps-5 text-red-600 cursor-pointer hover:underline"
                   onClick={() => setShowMore(true)}
                 >
                   Read More
                 </button>
-              </p>
-              <p>
-                2023 - Currently | Butikkmedarbeider, Låseansvarlig ved Meny
-                Skøyen
-              </p>
-              <p className="text-red-600">
-                2025 | Frontend Developer and Social Media Manager, Hort1 AS
               </p>
               <p>2021-2022 | Smittesporer, Oslo Kommune</p>
               <p>2016-2019 | Butikkmedarbeider, Vita Exclusive</p>

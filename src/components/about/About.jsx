@@ -39,25 +39,23 @@ export default function About() {
         <div className="flex flex-col items-center mt-6" data-aos="slide-up">
           <div className="w-full flex flex-col gap-4">
             <p className="mb-4 xl:text-xl">
-              <span className="font-semibold">Hi there!</span> My name is Lill,
-              a frontend developer based in Oslo, Norway. I love transforming
-              ideas into visually appealing, user-friendly, and functional
-              applications. My goal is to contribute to shaping a more
-              harmonious way of interacting with the ever-evolving web.
+              <span className="font-semibold">Hi there!</span> I'm Lill, a
+              frontend developer based in Horten, Norway, looking for
+              opportunities in the Vestfold area. I'm creative, I love design,
+              and I enjoy turning ideas into user-friendly and functional
+              websites.
             </p>
             <p className="mb-4 xl:text-xl">
-              Before diving into tech, I spent eight years as a professional
-              dancer and dance teacher, a journey that taught me discipline,
-              adaptability, and creative problem-solving. A decade in Oslo
-              inspired a move to a tiny house on wheels, where living close to
-              nature fuels my creativity and helps me maintain a healthy
-              work-life balance.
+              I graduated from the two-year Frontend Development program at
+              Noroff Vocational School in December 2024. Since then I've built a
+              product website for a small company, run my own online store and
+              done design work for local creatives. I'm eager to keep learning
+              and open to growing in different directions within development.
             </p>
             <p className="mb-4 xl:text-xl">
-              In December 2024, I graduated from a two-year frontend development
-              program at Noroff Vocational School. I’m excited to bring my
-              creativity and dedication to this new career path and make a
-              meaningful impact in the tech world.
+              Before tech, I worked as a professional dancer and dance teacher,
+              which taught me discipline, adaptability and creative
+              problem-solving.
             </p>
             <div className="flex w-full gap-4 xs:gap-8 justify-between ">
               <button
@@ -94,13 +92,13 @@ export default function About() {
               </button>
             </div>
           </div>
-          <div className="w-full flex mt-10" data-aos="slide-up">
+          {/* <div className="w-full flex mt-10" data-aos="slide-up">
             <img
               src={aboutImg}
               alt="Mirrored image of Lill-Kristine Konst"
               className="w-full h-full object-cover rounded shadow-lg"
             />
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

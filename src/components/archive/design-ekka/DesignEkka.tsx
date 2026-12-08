@@ -21,8 +21,8 @@ export default function DesignEkka() {
   </div>
 </div>
       <h4 className="text-customWhite p-2 px-5 text-2xl">LOGO: EKKA KERAMIKK</h4>
-      <p className="text-customWhite px-5 py-1 flex-grow">
-       Logo and business card design for a ceramic artist.
+      <p className="text-customWhite px-5 py-1 flex-grow mb-3">
+       Logo and business card design for a ceramic artist. Her love for tradition and ancient cultures inspired the use of runes in the logo. The symbol combines the runes for E, K, K and A, giving the artist a unique mark of her own.
       </p>
       
     </div>

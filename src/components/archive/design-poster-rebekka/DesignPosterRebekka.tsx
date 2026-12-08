@@ -23,7 +23,7 @@ export default function DesignPoster() {
 </div>
       <h4 className="text-customWhite p-2 px-5 text-2xl">Poster: "Du ser ut som meg"</h4>
       <p className="text-customWhite px-5 py-1 flex-grow mb-3">
-       Poster design for an artist's exhibition of painted faces, all marked by paint dripping down the canvas. I used one of the artist's paintings as the background and added black lines to emphasise the dripping effect. This also created a calm enough surface for the text to stay readable.
+       Poster design for an artist's exhibition of painted faces, all marked by paint dripping down the canvas. I used one of the artist's paintings as the background and added black lines to emphasise the dripping effect. This also created a calm enough surface for the text to stay readable. Designed in Figma.
       </p>
       
     </div>

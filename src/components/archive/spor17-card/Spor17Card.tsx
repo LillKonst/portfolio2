@@ -15,7 +15,7 @@ export default function Spor17Card() {
       <h4 className="text-customWhite p-2 px-5 text-2xl">SPOR17.NO</h4>
       <p className="text-customWhite px-5 py-1 flex-grow"> 
           My own online store selling Christmas and birthday cards. I built the frontend with React, TypeScript and Tailwind CSS, using Shopify as a headless backend for products and checkout.
-          Customers can browse products, add them to the cart and complete their purchase through Shopify's secure checkout. Orders are printed and shipped through Gelato.
+          Customers can browse products, add them to the cart and complete their purchase through Shopify's secure checkout. Orders are printed and shipped through Gelato. All products are illustrated by me using Figma.
           The site also includes store information and a contact form.
       </p>
       <div className="flex gap-4 p-3 mt-auto">

@@ -51,11 +51,6 @@ export default function About() {
               done design work for local creatives. I'm eager to keep learning
               and open to growing in different directions within development.
             </p>
-            <p className="mb-4 xl:text-xl">
-              Before tech, I worked as a professional dancer and dance teacher,
-              which taught me discipline, adaptability and creative
-              problem-solving.
-            </p>
             <div className="flex w-full gap-4 xs:gap-8 justify-between ">
               <button
                 onClick={() => scrollToSection("archive")}

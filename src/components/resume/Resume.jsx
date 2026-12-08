@@ -8,6 +8,7 @@ import Tailwind from "./skills-cards/tailwind/Tailwind";
 import Figma from "./skills-cards/figma/Figma";
 import SkillHTML from "./skills-cards/html/SkillHTML";
 import { useState } from "react";
+import Typescript from "./skills-cards/typescript/Typescript";
 
 export default function Resume() {
   const [showMore, setShowMore] = useState(false);
@@ -108,10 +109,10 @@ export default function Resume() {
           ) : (
             <div className="flex flex-col gap-6 md:gap-2 items-start">
               <p>2026 - present | Butikkmedarbeider, Meny Klokkerjordet</p>
-              <p>
+              <p className="mb-3">
                 2023 - 2026 | Butikkmedarbeider, Låseansvarlig ved Meny Skøyen
               </p>
-              <p>
+              <p className="mb-3">
                 2012 - 2025 | Dancer, choreographer and danceteacher{" "}
                 <button
                   className="ms-auto ps-5 text-red-600 cursor-pointer hover:underline"
@@ -136,6 +137,7 @@ export default function Resume() {
             <React />
             <Bootstrap />
             <Tailwind />
+            <Typescript />
             <Figma />
           </div>
         </div>
